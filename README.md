@@ -1,6 +1,6 @@
 # 💻 Notebook Price Prediction
 
-**Capstone Project — AI & Data Science Bootcamp 2024**
+**Capstone Project: AI & Data Science Bootcamp 2024**
 VISTEC – DEPA Thailand AI Research Institute
 
 ## Overview
