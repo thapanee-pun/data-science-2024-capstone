@@ -40,7 +40,3 @@ This project predicts notebook (laptop) prices based on hardware specifications 
 - Hardware specifications such as processor, RAM, and storage type are strong predictors of notebook pricing
 - Feature engineering and proper data cleaning significantly improved model accuracy
 - Comparing multiple models helped identify the best approach for this regression task
-
-## Author
-
-**Thapanee Punnavirat (Elly)**
